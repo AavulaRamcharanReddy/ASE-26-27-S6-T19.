@@ -8,10 +8,11 @@ TITLE OF THE PROJECT: Ai-based predictive and adaptive travel inteligence platfo
 
 
 
-S. No.	University ID	Name
-1	2420090013   B. Rahul Reddy
-2	2420030147	  A.	RamCharan Reddy
-3	2420090010	  Ch. Sai Srikar
+S. No.	University ID	Name 
+
+ 1	2420090013   B. Rahul Reddy
+ 2	2420030147	  A.	RamCharan Reddy
+ 3	2420090010	  Ch. Sai Srikar
 Name of the Guide	Dr. K. Bhavya Varma
  
                                                 Abstract
