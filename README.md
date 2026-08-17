@@ -3,15 +3,15 @@ The AI-Based Predictive and Adaptive Travel Intelligence Platform .
 
 DEPARTMENT OF CSE
 PROJECT ABSTRACT SUBMISSION 
-COURSE: ENGINEERING CAPSTONE PROJECT – 1(23IE4053R/23IE4053A)                            A.Y. 2026 - 2027
-TITLE OF THE PROJECT	
+COURSE: ENGINEERING CAPSTONE PROJECT – 1(23IE4053R/23IE4053A)                                                A.Y. 2026 - 2027
+TITLE OF THE PROJECT: Ai-based predictive and adaptive travel inteligence platform
 
 
 
 S. No.	University ID	Name
-1	2420090013	B. Rahul Reddy
-2	2420030147	A.	Ram Charan Reddy
-3	2420090010	                               Ch. Sai Srikar
+1	2420090013   B. Rahul Reddy
+2	2420030147	  A.	RamCharan Reddy
+3	2420090010	  Ch. Sai Srikar
 Name of the Guide	Dr. K. Bhavya Varma
  
                                                 Abstract
@@ -19,5 +19,5 @@ The AI-Based Predictive and Adaptive Travel Intelligence Platform is an intellig
 
 
 
-Signature of the Guide									HOD
+Signature of the Guide						                                                                                                         			HOD
 
