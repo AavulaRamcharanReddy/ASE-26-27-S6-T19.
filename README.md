@@ -30,7 +30,6 @@ The AI-Based Predictive and Adaptive Travel Intelligence Platform is an intellig
 
 
 Signature of the Guide		
-
                                                                                                                                         HOD
                                                                                                                                         
 
